@@ -16,7 +16,7 @@ Best used on Vanilla plays where you want achievements to let players know whos 
   > I've included the icon I used [in this repo](.forgejo/assets/factorio.png) (Inluding a gif!)
 * Factorio Server with RCON Enabled - [Read about the Startup Parameters here](https://wiki.factorio.com/Command_line_parameters#Multiplayer:~:text=gamepad(controller)%20support-,Server%20options,-%2D%2Dport)
 
-### Docker (recommended)
+### Docker (recommended) (WIP)
 
 1. Copy `compose.yaml` & `.env.example` to a folder on your Docker host.
 2. Rename `.env.example` to `.env` and fill it out
@@ -27,8 +27,6 @@ Best used on Vanilla plays where you want achievements to let players know whos 
 Docker Packages are hosted on my local [Forgejo instance](https://git.andrewstill.cloud).
 
 ### Standalone
-
-Docker Packages are hosted on my local [Forgejo instance](https://git.andrewstill.cloud).
 
 1. Download the latest release from GitHub
 2. [Install Node.JS v24 and PNPM](https://nodejs.org/en/download/current)
